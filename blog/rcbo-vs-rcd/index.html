@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RCBO กับ RCD ต่างกันยังไง? บ้านควรติดเครื่องตัดไฟรั่วแบบไหน | เกษรถาวร</title>
+<meta name="description" content="RCD, RCCB, RCBO ต่างกันอย่างไร ป้องกันอะไรได้บ้าง ข้อดีข้อเสียของแต่ละแบบ และควรติดกันไฟรั่ว 30mA ตรงไหนในบ้านให้ปลอดภัยที่สุด">
+<link rel="canonical" href="https://www.kesornthaworn.com/blog/rcbo-vs-rcd/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#151C25">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="th_TH">
+<meta property="og:site_name" content="บริษัท เกษรถาวร จำกัด">
+<meta property="og:url" content="https://www.kesornthaworn.com/blog/rcbo-vs-rcd/">
+<meta property="og:title" content="RCBO กับ RCD ต่างกันยังไง? บ้านควรติดเครื่องตัดไฟรั่วแบบไหน | เกษรถาวร">
+<meta property="og:description" content="RCD, RCCB, RCBO ต่างกันอย่างไร ป้องกันอะไรได้บ้าง ข้อดีข้อเสียของแต่ละแบบ และควรติดกันไฟรั่ว 30mA ตรงไหนในบ้านให้ปลอดภัยที่สุด">
+<meta property="og:image" content="https://www.kesornthaworn.com/images/blog/rcbo-vs-rcd.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="อุปกรณ์ RCBO และ RCD ติดตั้งคู่กันบนรางในตู้ไฟ">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@500;600;700&amp;family=IBM+Plex+Sans+Thai:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--night:#151C25;--on-night:#E8EDF2;--on-night-muted:#A9B6C3;--blue:#006AA7;--blue-text:#00588C;--yellow:#FECC02;--bg:#EEF1F4;--surface:#FFFFFF;--ink:#18212B;--muted:#56626F;--line:#D3D9DF;--display:"Bai Jamjuree","IBM Plex Sans Thai",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 "IBM Plex Sans Thai",system-ui,sans-serif;padding-bottom:72px}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--blue-text)}
+a:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+header{background:var(--night);color:var(--on-night);position:sticky;top:0;z-index:10;line-height:1.25}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px;max-width:1100px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--on-night);text-decoration:none}
+.brand b{font:700 20px/1.1 var(--display);display:block}
+.brand small{font-size:11px;letter-spacing:.08em;color:var(--on-night-muted)}
+.hnav{display:flex;gap:8px;align-items:center}
+.hnav a{color:var(--on-night);text-decoration:none;font-weight:600;font-size:15px;padding:8px 10px;border-radius:8px}
+.hnav a.cta{color:var(--night);background:var(--yellow);padding:9px 14px}
+.hnav a{white-space:nowrap}
+@media(max-width:640px){.hnav a.hide-sm{display:none}.brand small{display:none}.hnav a.cta{font-size:14px;padding:8px 12px}}
+.wrap{max-width:820px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.crumb{font-size:14px;color:var(--muted);padding-top:20px}
+.crumb a{color:var(--muted)}
+.chip{display:inline-block;font:600 13px/1 var(--display);padding:6px 10px;border-radius:999px;color:#fff;margin:14px 0 10px}
+h1{font:700 clamp(26px,5vw,38px)/1.3 var(--display);margin:0 0 10px;text-wrap:balance}
+.meta{color:var(--muted);font-size:14px;margin:0 0 18px}
+.cover{border-radius:12px;overflow:hidden;margin:0 0 24px;box-shadow:0 12px 32px -14px rgba(16,24,40,.25)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px clamp(18px,4vw,40px) 28px}
+.post h2{font:700 24px/1.4 var(--display);margin:34px 0 10px;padding-top:4px;scroll-margin-top:80px}
+.post h3{font:600 19px/1.45 var(--display);margin:24px 0 6px}
+.post p{margin:0 0 14px}
+.post ul,.post ol{margin:0 0 16px;padding-left:24px}
+.post li{margin:4px 0}
+.post blockquote{margin:18px 0;padding:14px 18px;background:#FFF8D6;border-left:4px solid var(--yellow);border-radius:8px}
+.post blockquote p{margin:0}
+.tbl{overflow-x:auto;margin:0 0 18px}
+.post table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.6;min-width:520px}
+.post th,.post td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+.post th{background:#E9EEF3;font-family:var(--display)}
+.toc{background:#F4F6F8;border:1px solid var(--line);border-radius:10px;padding:12px 18px;margin:22px 0 6px;font-size:15px}
+.toc b{font-family:var(--display)}
+.toc ol{margin:6px 0 0;padding-left:22px}
+.cta-box{background:var(--night);color:var(--on-night);border-radius:12px;padding:22px;margin:30px 0 6px}
+.cta-box h2{color:#fff;margin:0 0 6px!important;font-size:22px}
+.cta-box p{color:var(--on-night-muted);margin:0 0 14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 18px;border-radius:8px;font:600 16px var(--display);text-decoration:none}
+.btn-y{background:var(--yellow);color:var(--night)}
+.btn-o{border:1.5px solid var(--on-night-muted);color:var(--on-night)}
+.btn-g{background:#06C755;color:#fff}
+.faq details{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:0 0 10px;background:#FAFBFC}
+.faq summary{font:600 17px/1.5 var(--display);cursor:pointer}
+.faq details p{margin:8px 0 0}
+.related{margin:34px 0 0}
+.related h2{font:700 22px var(--display);margin:0 0 12px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.pc{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;transition:transform .15s}
+.pc:hover{transform:translateY(-2px)}
+.pc .ct{font:600 12px var(--display);margin:12px 14px 0}
+.pc b{font:600 17px/1.45 var(--display);margin:4px 14px 6px;display:block}
+.pc span.d{color:var(--muted);font-size:14px;line-height:1.6;margin:0 14px 14px}
+footer{background:var(--night);color:var(--on-night-muted);font-size:14px;margin-top:48px}
+footer .wrap{padding-block:26px;max-width:1100px}
+footer a{color:var(--on-night)}
+.callbar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px max(12px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));background:rgba(21,28,37,.96);z-index:20}
+.callbar .btn{flex:1;min-height:44px;font-size:15px;padding:8px}
+@media(min-width:900px){.callbar{display:none}body{padding-bottom:0}}
+.hub-hero{background:var(--night);color:var(--on-night);padding:34px 0 30px}
+.hub-hero h1{color:#fff}
+.hub-hero p{color:var(--on-night-muted);margin:0;max-width:640px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}
+.tabs button{font:600 15px var(--display);padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;min-height:42px}
+.tabs button[aria-pressed=true]{background:var(--night);color:#fff;border-color:var(--night)}
+.wide{max-width:1100px}
+.sec-t{font:700 24px var(--display);margin:30px 0 14px;display:flex;align-items:center;gap:10px}
+.sec-t i{width:12px;height:12px;border-radius:3px;display:inline-block}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "@id": "https://www.kesornthaworn.com/blog/rcbo-vs-rcd/#article", "headline": "RCBO กับ RCD ต่างกันยังไง? บ้านควรติดเครื่องตัดไฟรั่วแบบไหน", "description": "RCD, RCCB, RCBO ต่างกันอย่างไร ป้องกันอะไรได้บ้าง ข้อดีข้อเสียของแต่ละแบบ และควรติดกันไฟรั่ว 30mA ตรงไหนในบ้านให้ปลอดภัยที่สุด", "image": ["https://www.kesornthaworn.com/images/blog/rcbo-vs-rcd.jpg"], "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "th", "mainEntityOfPage": "https://www.kesornthaworn.com/blog/rcbo-vs-rcd/", "articleSection": "งานไฟฟ้า", "author": {"@type": "Organization", "name": "ทีมช่าง บริษัท เกษรถาวร จำกัด", "url": "https://www.kesornthaworn.com/"}, "publisher": {"@id": "https://www.kesornthaworn.com/#business"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "หน้าแรก", "item": "https://www.kesornthaworn.com/"}, {"@type": "ListItem", "position": 2, "name": "บทความ", "item": "https://www.kesornthaworn.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "RCBO กับ RCD ต่างกันยังไง? บ้านควรติดเครื่องตัดไฟรั่วแบบไหน", "item": "https://www.kesornthaworn.com/blog/rcbo-vs-rcd/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "มีสายดินแล้ว ยังต้องติดกันไฟรั่วอีกไหม?", "acceptedAnswer": {"@type": "Answer", "text": "ควรมีทั้งสองอย่าง สายดินช่วยให้ไฟรั่วไหลลงดินแทนตัวคน ส่วนเครื่องตัดไฟรั่วจะตัดไฟทันทีเมื่อตรวจพบ ทำงานเสริมกัน"}}, {"@type": "Question", "name": "กันไฟรั่วตัดบ่อย ควรทำยังไง?", "acceptedAnswer": {"@type": "Answer", "text": "มักมีจุดไฟรั่วจริง เช่น เครื่องทำน้ำอุ่น ปลั๊กนอกบ้านโดนน้ำ หรือสายชำรุด ไม่ควรถอดกันไฟรั่วออก ควรให้ช่างหาจุดรั่ว"}}, {"@type": "Question", "name": "RCBO ราคาแพงกว่า RCD เท่าไหร่?", "acceptedAnswer": {"@type": "Answer", "text": "ต่อหนึ่งวงจร RCBO แพงกว่า แต่ถ้าเทียบกับ RCD + เบรกเกอร์ลูกย่อย ราคาจะใกล้กันขึ้น ขึ้นกับยี่ห้อและจำนวนวงจร"}}]}, {"@type": ["GeneralContractor", "Electrician"], "@id": "https://www.kesornthaworn.com/#business", "name": "บริษัท เกษรถาวร จำกัด", "url": "https://www.kesornthaworn.com/", "telephone": "+66897423332", "logo": "https://www.kesornthaworn.com/icon-512.png", "address": {"@type": "PostalAddress", "streetAddress": "48/402 หมู่ที่ 6 ถนนพุทธมณฑลสาย 4 ตำบลกระทุ่มล้ม", "addressLocality": "อำเภอสามพราน", "addressRegion": "นครปฐม", "postalCode": "73220", "addressCountry": "TH"}}]}</script>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="/"><img src="/logo.png" alt="โลโก้ เกษรถาวร" width="34" height="39"><span><b>เกษรถาวร</b><small>KESORNTHAWORN CO., LTD.</small></span></a>
+<nav class="hnav"><a class="hide-sm" href="/">หน้าแรก</a><a class="hide-sm" href="/blog/">บทความ</a><a class="cta" href="/#contact">ขอใบเสนอราคา</a></nav>
+</div></header>
+<main><div class="wrap">
+<p class="crumb"><a href="/">หน้าแรก</a> › <a href="/blog/">บทความ</a> › งานไฟฟ้า</p>
+<article>
+<span class="chip" style="background:#F5A300">งานไฟฟ้า</span>
+<h1>RCBO กับ RCD ต่างกันยังไง? บ้านควรติดเครื่องตัดไฟรั่วแบบไหน</h1>
+<p class="meta">โดย ทีมช่าง บริษัท เกษรถาวร จำกัด · <time datetime="2026-11-30">30 พฤศจิกายน 2569</time></p>
+<figure class="cover"><img src="/images/blog/rcbo-vs-rcd.webp" alt="อุปกรณ์ RCBO และ RCD ติดตั้งคู่กันบนรางในตู้ไฟ" width="1200" height="630" fetchpriority="high"></figure>
+<div class="card post">
+<nav class="toc" aria-label="สารบัญ"><b>ในบทความนี้</b><ol><li><a href="#s1">ชื่อเรียกต่างๆ หมายถึงอะไร</a></li><li><a href="#s2">เปรียบเทียบ RCCB (RCD) กับ RCBO</a></li><li><a href="#s3">ค่า 30mA สำคัญยังไง</a></li><li><a href="#s4">จุดที่ควรติดกันไฟรั่ว</a></li><li><a href="#s5">แบบไหนเหมาะกับบ้านคุณ</a></li><li><a href="#s6">ดูแลรักษา</a></li><li><a href="#s7">สรุป</a></li></ol></nav>
+<p>เครื่องตัดไฟรั่วคืออุปกรณ์ที่ <strong>ช่วยชีวิตคนจากไฟดูด</strong> ได้จริง แต่ชื่อเรียกมีหลายแบบจนสับสน ทั้ง RCD, RCCB, RCBO, ELCB บทความนี้สรุปให้เข้าใจง่ายๆ ว่าต่างกันยังไง และบ้านเราควรใช้แบบไหน</p>
+<h2 id="s1">ชื่อเรียกต่างๆ หมายถึงอะไร</h2>
+<ul>
+<li><strong>RCD (Residual Current Device)</strong> ชื่อเรียกรวมของอุปกรณ์ตัดไฟรั่วทุกชนิด</li>
+<li><strong>RCCB (Residual Current Circuit Breaker)</strong> ตัดไฟรั่วอย่างเดียว <strong>ไม่ป้องกันไฟเกินหรือลัดวงจร</strong> ต้องใช้คู่กับเบรกเกอร์</li>
+<li><strong>RCBO (Residual Current Breaker with Overcurrent)</strong> รวม 2 อย่างในตัวเดียว คือ <strong>ตัดไฟรั่ว + ตัดไฟเกิน/ลัดวงจร</strong></li>
+<li><strong>ELCB</strong> ชื่อเรียกแบบเก่า ปัจจุบันมักหมายถึงเครื่องตัดไฟรั่วแบบเดียวกัน</li>
+</ul>
+<h2 id="s2">เปรียบเทียบ RCCB (RCD) กับ RCBO</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>หัวข้อ</th>
+<th>RCCB / RCD</th>
+<th>RCBO</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ตัดไฟรั่ว</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>ตัดไฟเกิน / ลัดวงจร</td>
+<td>✗ (ต้องมีเบรกเกอร์คู่)</td>
+<td>✓</td>
+</tr>
+<tr>
+<td>ติดตั้งแบบ</td>
+<td>คุมหลายวงจรพร้อมกัน</td>
+<td>คุมวงจรเดียว</td>
+</tr>
+<tr>
+<td>ถ้ามีไฟรั่ว 1 จุด</td>
+<td>ไฟดับทุกวงจรที่อยู่ใต้มัน</td>
+<td>ดับเฉพาะวงจรนั้น</td>
+</tr>
+<tr>
+<td>ราคา</td>
+<td>ถูกกว่าเมื่อคุมหลายวงจร</td>
+<td>แพงกว่าต่อวงจร</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>สรุปง่ายๆ:</strong> RCD ตัวเดียวคุมหลายวงจร ประหยัดกว่า แต่ถ้ารั่วจุดเดียวไฟดับหลายห้อง ส่วน RCBO แยกคุมทีละวงจร หาจุดรั่วง่ายและไม่ดับทั้งบ้าน</p>
+<h2 id="s3">ค่า 30mA สำคัญยังไง</h2>
+<p>ตัวเลข mA (มิลลิแอมป์) คือความไวในการตัด สำหรับ <strong>ป้องกันคน</strong> ต้องใช้ <strong>ไม่เกิน 30mA</strong> ซึ่งตัดเร็วพอจะลดอันตรายจากไฟดูดได้ ส่วนค่า 100mA หรือ 300mA ใช้ป้องกันอัคคีภัยหรือคุมระบบใหญ่ ไม่เหมาะกับการป้องกันคนโดยตรง</p>
+<h2 id="s4">จุดที่ควรติดกันไฟรั่ว</h2>
+<p>ตามมาตรฐานการติดตั้งทางไฟฟ้า วงจรเหล่านี้ควรมีเครื่องตัดไฟรั่ว 30mA</p>
+<ul>
+<li>เครื่องทำน้ำอุ่น และปลั๊กในห้องน้ำ</li>
+<li>ปลั๊กใกล้อ่างล้างจาน ซิงก์ครัว</li>
+<li>ปลั๊กและไฟนอกอาคาร ไฟสนาม ปั๊มน้ำ</li>
+<li>เครื่องซักผ้า และจุดที่มีความชื้น</li>
+</ul>
+<h2 id="s5">แบบไหนเหมาะกับบ้านคุณ</h2>
+<ul>
+<li><strong>บ้านทั่วไป งบจำกัด:</strong> ใช้ RCD 1 ตัวคุมกลุ่มวงจรที่เสี่ยง (ห้องน้ำ ครัว นอกบ้าน) ส่วนไฟแสงสว่างแยกไว้ ไม่ให้ไฟดับทั้งบ้านตอนรั่ว</li>
+<li><strong>บ้านใหม่หรือรีโนเวท:</strong> ใช้ RCBO แยกวงจรที่สำคัญ หาจุดรั่วง่าย ใช้งานสะดวกกว่าในระยะยาว</li>
+</ul>
+<h2 id="s6">ดูแลรักษา</h2>
+<p>กดปุ่ม <strong>TEST</strong> เดือนละครั้ง ถ้ากดแล้วไม่ตัด แปลว่าอุปกรณ์เสีย ต้องเปลี่ยนทันที เพราะเวลาเกิดไฟดูดจริงมันจะไม่ทำงาน</p>
+<h2 id="s7">สรุป</h2>
+<p><strong>RCD = ตัดไฟรั่วอย่างเดียว, RCBO = ตัดไฟรั่ว + ไฟเกินในตัวเดียว</strong> ทั้งคู่ช่วยกันไฟดูดได้ถ้าเลือก 30mA สิ่งสำคัญคือต้องมี และต้องทดสอบสม่ำเสมอ</p>
+<aside class="cta-box"><h2>ให้ช่างเกษรถาวรช่วยดูให้</h2>
+<p>รับงานระบบไฟฟ้า บ้าน อาคาร และโรงงาน ประเมินหน้างานและเสนอราคาชัดเจน ส่งรูปหน้างานมาทาง LINE ให้ช่างประเมินเบื้องต้นได้ฟรี บริการย่านพุทธมณฑลสาย 4 นครปฐม กรุงเทพฯ ฝั่งตะวันตก และรับงานโครงการทั่วภาคกลาง</p>
+<div class="btns"><a class="btn btn-y" href="tel:0897423332">โทร 089-742-3332</a><a class="btn btn-g" href="https://line.me/R/ti/p/@kteng" rel="noopener">ส่งรูปทาง LINE @kteng</a></div></aside>
+<section class="faq"><h2 id="faq">คำถามที่พบบ่อย</h2><details><summary>มีสายดินแล้ว ยังต้องติดกันไฟรั่วอีกไหม?</summary><p>ควรมีทั้งสองอย่าง สายดินช่วยให้ไฟรั่วไหลลงดินแทนตัวคน ส่วนเครื่องตัดไฟรั่วจะตัดไฟทันทีเมื่อตรวจพบ ทำงานเสริมกัน</p></details><details><summary>กันไฟรั่วตัดบ่อย ควรทำยังไง?</summary><p>มักมีจุดไฟรั่วจริง เช่น เครื่องทำน้ำอุ่น ปลั๊กนอกบ้านโดนน้ำ หรือสายชำรุด ไม่ควรถอดกันไฟรั่วออก ควรให้ช่างหาจุดรั่ว</p></details><details><summary>RCBO ราคาแพงกว่า RCD เท่าไหร่?</summary><p>ต่อหนึ่งวงจร RCBO แพงกว่า แต่ถ้าเทียบกับ RCD + เบรกเกอร์ลูกย่อย ราคาจะใกล้กันขึ้น ขึ้นกับยี่ห้อและจำนวนวงจร</p></details></section>
+</div>
+</article>
+<section class="related"><h2>บทความที่เกี่ยวข้อง</h2><div class="grid"><a class="pc" href="/blog/check-electric-leak/" data-cat="elec"><img src="/images/blog/check-electric-leak.webp" alt="ช่างไฟฟ้าใช้ปากกาวัดไฟตรวจเต้ารับบนผนังบ้าน" width="1200" height="630" loading="lazy" decoding="async"><span class="ct" style="color:#F5A300">งานไฟฟ้า</span><b>วิธีเช็กไฟรั่วในบ้านด้วยตัวเอง ก่อนเรียกช่าง (ปลอดภัย ทำได้จริง)</b><span class="d">สงสัยว่าบ้านไฟรั่ว ค่าไฟแพงผิดปกติ จับเครื่องใช้ไฟฟ้าแล้วรู้สึกซ่า วิธีเช็กไฟรั่วด้วยมิเตอร์ไฟฟ้า ไขควงวัดไฟ แ…</span></a><a class="pc" href="/blog/thw-vs-vaf-cable/" data-cat="elec"><img src="/images/blog/thw-vs-vaf-cable.webp" alt="ม้วนสายไฟหลายสี สาย THW แกนเดี่ยว และสาย VAF แบบแบน บนโต๊ะช่าง" width="1200" height="630" loading="lazy" decoding="async"><span class="ct" style="color:#F5A300">งานไฟฟ้า</span><b>สายไฟ THW กับ VAF ต่างกันยังไง? เลือกใช้งานแบบไหนให้ถูกต้อง</b><span class="d">สายไฟ THW (60227 IEC 01) และ VAF ต่างกันอย่างไร ใช้งานแบบไหน เดินในท่อหรือตีกิ๊บ พร้อมความหมายสีสายไฟตามมาตรฐา…</span></a><a class="pc" href="/blog/meter-upgrade/" data-cat="elec"><img src="/images/blog/meter-upgrade.webp" alt="มิเตอร์ไฟฟ้าติดบนเสาคอนกรีตหน้าบ้าน" width="1200" height="630" loading="lazy" decoding="async"><span class="ct" style="color:#F5A300">งานไฟฟ้า</span><b>ขอเพิ่มขนาดมิเตอร์ไฟฟ้า ต้องทำยังไง? ขั้นตอน เอกสาร และสิ่งที่ต้องเตรียม</b><span class="d">อยากติดแอร์เพิ่ม ชาร์จรถ EV หรือไฟตกบ่อย อาจต้องเพิ่มขนาดมิเตอร์ ขนาดมิเตอร์มีอะไรบ้าง ขั้นตอนขอเพิ่มกับการไฟฟ…</span></a></div></section>
+</div></main>
+<footer><div class="wrap">
+<p><strong style="color:#fff">บริษัท เกษรถาวร จำกัด</strong> · รับเหมางานระบบไฟฟ้า โซลาร์เซลล์ ระบบแจ้งเหตุเพลิงไหม้ ระบบดับเพลิง และงานก่อสร้าง</p>
+<p>48/402 หมู่ที่ 6 ถนนพุทธมณฑลสาย 4 ตำบลกระทุ่มล้ม อำเภอสามพราน จังหวัดนครปฐม 73220</p>
+<p>โทร <a href="tel:0897423332">089-742-3332</a>, <a href="tel:0626699544">062-669-9544</a> · LINE: <a href="https://line.me/R/ti/p/@kteng" rel="noopener">@kteng</a></p>
+<p><a href="/">หน้าแรก</a> · <a href="/blog/">บทความทั้งหมด</a> · <a href="/privacy.html">นโยบายความเป็นส่วนตัว</a></p>
+</div></footer>
+<div class="callbar"><a class="btn btn-o" href="tel:0897423332">โทร</a><a class="btn btn-g" href="https://line.me/R/ti/p/@kteng" rel="noopener">LINE</a><a class="btn btn-y" href="/#contact">ขอราคา</a></div>
+</body>
+</html>
