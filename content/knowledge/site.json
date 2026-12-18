@@ -1,0 +1,41 @@
+{
+  "base_url": "https://www.kesornthaworn.com",
+  "section_path": "/knowledge/",
+  "section_name": "ศูนย์ความรู้",
+  "section_title": "Engineering Knowledge Center",
+  "section_tagline": "ศูนย์รวมความรู้งานระบบอาคาร ระบบแจ้งเหตุเพลิงไหม้ ระบบดับเพลิง และงานไฟฟ้า เขียนโดยทีมช่างที่ทำงานหน้างานจริง พร้อมคลิปอธิบายภาพ 3D",
+  "section_description": "Engineering Knowledge Center ของบริษัท เกษรถาวร จำกัด รวมบทความและคลิปความรู้ระบบแจ้งเหตุเพลิงไหม้ Fire Alarm ระบบสปริงเกอร์ VESDA ระบบดับเพลิง และงานไฟฟ้า อธิบายเข้าใจง่ายโดยทีมช่าง",
+  "author": "ทีมช่าง บริษัท เกษรถาวร จำกัด",
+  "company": "บริษัท เกษรถาวร จำกัด",
+  "company_en": "KESORNTHAWORN CO., LTD.",
+  "page_size": 12,
+  "categories": {
+    "fire-alarm": {"name": "ระบบแจ้งเหตุเพลิงไหม้", "short": "Fire Alarm", "color": "#D93A3A", "description": "ระบบแจ้งเหตุเพลิงไหม้ทุกแบบ Conventional, Addressable, Wireless, Hybrid และระบบตรวจจับควันความไวสูง"},
+    "fire-protection": {"name": "ระบบป้องกันอัคคีภัย", "short": "Fire Protection", "color": "#C2560C", "description": "ระบบดับเพลิงด้วยน้ำ สปริงเกอร์ ปั๊มดับเพลิง ท่อยืน และอุปกรณ์ดับเพลิง"}
+  },
+  "blog_categories": {
+    "elec": "งานไฟฟ้า",
+    "fire": "ดับเพลิง & Fire Alarm",
+    "build": "งานก่อสร้าง",
+    "solar": "โซลาร์เซลล์",
+    "reno": "งานต่อเติม"
+  },
+  "contact": {
+    "phone_display": "089-742-3332",
+    "phone_tel": "0897423332",
+    "phone_intl": "+66897423332",
+    "phone2_display": "062-669-9544",
+    "phone2_tel": "0626699544",
+    "line_id": "@kteng",
+    "line_url": "https://line.me/R/ti/p/@kteng",
+    "email": "kaewduangta555@gmail.com",
+    "address": "48/402 หมู่ที่ 6 ถนนพุทธมณฑลสาย 4 ตำบลกระทุ่มล้ม อำเภอสามพราน จังหวัดนครปฐม 73220",
+    "contact_url": "/#contact",
+    "fire_service_url": "/#svc-fire"
+  },
+  "cta": {
+    "heading": "กำลังมองหาผู้เชี่ยวชาญด้านระบบแจ้งเหตุเพลิงไหม้และระบบป้องกันอัคคีภัย?",
+    "text": "ปรึกษาทีมงาน บริษัท เกษรถาวร จำกัด เพื่อรับคำแนะนำและประเมินแนวทางการติดตั้งให้เหมาะสมกับอาคารของคุณ",
+    "services": "ออกแบบ ติดตั้ง ตรวจสอบ และปรับปรุง Fire Alarm (Conventional, Addressable, Wireless, Hybrid), VESDA, ระบบสปริงเกอร์ และระบบป้องกันอัคคีภัย รวมถึงงานระบบไฟฟ้า งานก่อสร้างและรีโนเวท"
+  }
+}
